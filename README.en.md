@@ -1,7 +1,7 @@
 # Douyin Creator Center Collector
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Node.js](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg)](https://nodejs.org/)
+[![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![Playwright](https://img.shields.io/badge/playwright-%3E%3D1.49-2EAD33.svg)](https://playwright.dev/)
 
 [简体中文](README.md) | English
@@ -23,7 +23,7 @@ A small tool that reuses your logged-in browser session to export the work list 
 
 ## Requirements
 
-- Node.js 18+
+- Node.js 20+
 - Windows, macOS, or Linux
 - Chrome, Edge, or Playwright's bundled Chromium
 - A Douyin account that can access Creator Center

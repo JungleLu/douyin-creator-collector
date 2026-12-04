@@ -18,7 +18,7 @@
 
 ## 开发环境
 
-- Node.js 18+
+- Node.js 20+
 - npm
 - Windows、macOS 或 Linux
 - 一个你可以合法登录的抖音创作者中心账号，用于手动测试

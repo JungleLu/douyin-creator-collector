@@ -1,7 +1,7 @@
 # 抖音创作者中心作品采集器
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Node.js](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg)](https://nodejs.org/)
+[![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![Playwright](https://img.shields.io/badge/playwright-%3E%3D1.49-2EAD33.svg)](https://playwright.dev/)
 [![CI](https://github.com/JungleLu/douyin-creator-collector/actions/workflows/ci.yml/badge.svg)](https://github.com/JungleLu/douyin-creator-collector/actions/workflows/ci.yml)
 
@@ -24,7 +24,7 @@
 
 ## 环境要求
 
-- Node.js 18 或更高版本
+- Node.js 20 或更高版本
 - Windows、macOS 或 Linux
 - 本机安装 Chrome 或 Edge，或安装 Playwright 自带的 Chromium
 - 一个可以正常登录抖音创作者中心的账号

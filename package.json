@@ -33,7 +33,7 @@
     "check": "node --check bin/cli.mjs && node --check src/core.mjs && node --check src/playwright-driver.mjs && node --check collect.mjs"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=20"
   },
   "dependencies": {
     "playwright": "^1.49.0"

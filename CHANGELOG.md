@@ -18,6 +18,7 @@
 
 - `config.json` 的 `outputDir` 改为相对仓库目录
 - 默认输出按账号隔离，避免多账号互相覆盖
+- 运行环境要求调整为 Node.js 20+（Playwright 当前版本要求）
 
 ### Fixed
 
