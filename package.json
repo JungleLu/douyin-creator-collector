@@ -1,0 +1,50 @@
+{
+  "name": "douyin-creator-collector",
+  "version": "0.2.0",
+  "description": "采集抖音创作者中心的作品列表与数据指标，输出按账号分开的 JSON/CSV",
+  "type": "module",
+  "author": "JungleLu",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JungleLu/douyin-creator-collector.git"
+  },
+  "homepage": "https://github.com/JungleLu/douyin-creator-collector#readme",
+  "bugs": {
+    "url": "https://github.com/JungleLu/douyin-creator-collector/issues"
+  },
+  "bin": {
+    "douyin-creator-collector": "bin/cli.mjs"
+  },
+  "main": "src/core.mjs",
+  "exports": {
+    ".": "./src/core.mjs",
+    "./playwright-driver": "./src/playwright-driver.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "docs",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "start": "node bin/cli.mjs",
+    "collect": "node bin/cli.mjs",
+    "check": "node --check bin/cli.mjs && node --check src/core.mjs && node --check src/playwright-driver.mjs && node --check collect.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  },
+  "keywords": [
+    "douyin",
+    "creator-center",
+    "playwright",
+    "collector",
+    "data-export",
+    "csv"
+  ],
+  "license": "MIT"
+}

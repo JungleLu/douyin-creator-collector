@@ -1,0 +1,8 @@
+{
+  "outputDir": "output",
+  "count": 40,
+  "maxPages": 50,
+  "status": 0,
+  "keepRaw": true,
+  "accountSubdir": true
+}

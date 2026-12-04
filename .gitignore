@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Collector output and raw responses (may contain personal account data)
+output/
+output-*/
+*.tgz
+
+# Local logs and browser state
+*.log
+debug.log
+profile/
+.user-data/
+
+# Environment and editor files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Test and coverage artifacts
+coverage/
+.nyc_output/
